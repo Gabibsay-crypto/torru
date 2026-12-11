@@ -1,0 +1,13 @@
+{
+ "build": 223501,
+ "images": {
+  "Frameworks/MtProtoKitFramework.framework/MtProtoKitFramework": "353b3098f51a0a0f619813cf7a85faab68616d676a5c177042a1c922713c98f2",
+  "Frameworks/PostboxFramework.framework/PostboxFramework": "b5d3ac7b7e373b03a9526a38a86d36ae79df9de78e7b96ca3ea8a0ca985a21aa",
+  "Frameworks/SpotifyiOS.framework/SpotifyiOS": "9c6f04ad1a28b57b0461bdd0991512c986b829bfd526f484bae63ec07329a342",
+  "Frameworks/SwiftSignalKitFramework.framework/SwiftSignalKitFramework": "0b97316461d784a4900d5af36fad4a523efd94076e762e598b4513b89efe8eae",
+  "Frameworks/TelegramCoreFramework.framework/TelegramCoreFramework": "1a3eb5075dc8f2c6b7be74d060119eab441be82274de057d31cb97580fcd3e8d",
+  "Frameworks/TelegramUIFramework.framework/TelegramUIFramework": "5c871a4abb9e64b7bff94c4d0e52868a77322c40da022f29582560d1ec2af97c",
+  "Frameworks/WidgetRuntimeFramework.framework/WidgetRuntimeFramework": "0798e2d5a076cbb88c44dc57e4eda5e07311607261438cbb8affd4f9896f5e22",
+  "Swiftgram": "840358ed7ba6e1651ccc89abafd04717096153b3e8612d5baf4eda778a3ca08d"
+ }
+}
